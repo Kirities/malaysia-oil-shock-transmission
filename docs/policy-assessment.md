@@ -1,10 +1,12 @@
-# Oil Shock Transmission and Policy Design in Malaysia
+# Inflation and Fiscal Exposure under an Oil Supply Shock:
+
+*Fuel Price Pass-Through under Malaysia’s Subsidy Regime*
 
 [Overview](../README.md) · [简体中文](policy-assessment.zh-CN.md)
 
 ## Executive assessment
 
-Malaysia's experience in the first half of 2026 shows how a common external shock can produce very different movements in transport prices, headline inflation and government spending. The analysis connects the Hormuz transit disruption to Malaysia's fuel-pricing system, then examines how the resulting costs are distributed across households, firms and the public budget. The policy priority is to preserve purchasing power and viable business operations during a temporary disruption while retaining room to respond if the shock persists.
+In the first half of 2026, the Hormuz supply disruption raised international oil costs while Malaysia maintained administered prices for subsidised fuels. Transport inflation rose more sharply than headline inflation between February and April, and reported RON95 and diesel subsidies increased over the early months of the shock. The analysis uses these developments to examine how fuel-price protection changes who pays and when. It evaluates how targeted household relief and SME working-capital support can complement that protection while preserving fiscal room if the disruption persists.
 
 ## 1. From a shipping disruption to a domestic price shock
 
@@ -18,7 +20,7 @@ Brent rose by 65.5% between February and April, then fell to USD 85.40 per barre
 | Malaysia headline CPI, year on year | 1.4% | 1.9% | 1.9% |
 | Malaysia transport CPI, year on year | −0.7% | 4.1% | 2.8% |
 
-## 2. How the costs are distributed
+## 2. Who absorbs the costs of the oil shock
 
 **Households.** Administered fuel prices can limit the immediate increase faced by eligible motorists. Households that drive little may experience the shock through food distribution, services or public transport. The purchasing-power effect depends on each household's spending mix and actual access to subsidies and transfers. Sumbangan Tunai Rahmah (STR) provides cash support. Sumbangan Asas Rahmah (SARA) provides MyKad-based credit for essentials. The 2026 programme includes eligible STR recipients beyond the eKasih poor and extremely poor groups, with benefit levels varying by status. [Household programme source](sources.md#event-and-policy-evidence)
 
@@ -29,6 +31,8 @@ Brent rose by 65.5% between February and April, then fell to USD 85.40 per barre
 **Monetary and market conditions.** Bank Negara Malaysia held the Overnight Policy Rate at 2.75% on 7 May. The case for a hold is strongest when the increase remains concentrated in fuel-related prices and expectations are stable. A broader rise in core prices, wages or expectations would change that assessment. A weaker ringgit raises the local-currency cost of a given USD oil price, although the ringgit's response to an oil shock depends on broader trade and financial conditions. Lending spreads and credit availability can also change while the policy rate stays fixed. [May monetary policy statement](https://www.bnm.gov.my/-/monetary-policy-statement-07052026)
 
 ## 3. Transmission and sensitivity
+
+The sensitivity analysis examines how exchange-rate movements and fuel-price protection change the response of consumer prices to a given Brent shock. It separates the direct fuel-price contribution from the indirect contribution through other goods and services.
 
 Let `p` be the proportional increase in the USD Brent price and `e` the proportional increase in MYR per USD. Positive `e` represents ringgit depreciation. Ignoring changes in freight, insurance and grade differentials, the proportional change in a benchmark input cost is `m = (1 + p)(1 + e) − 1`.
 

@@ -1,8 +1,10 @@
-# Oil Shock Transmission and Policy Design in Malaysia
+# Inflation and Fiscal Exposure under an Oil Supply Shock:
+
+*Fuel Price Pass-Through under Malaysia’s Subsidy Regime*
 
 [简体中文](README.zh-CN.md)
 
-This macro-financial policy assessment examines the first half of 2026, when disruption in the Strait of Hormuz raised global oil costs and tested Malaysia's fuel pricing, monetary policy and social protection. It follows the shock from landed costs to the consumer basket, firm cash flow and the public budget.
+When the Strait of Hormuz disruption raised global oil costs in the first half of 2026, Malaysian consumers faced higher transport prices while eligible motorists continued to buy subsidised RON95 at administered prices. This study traces the shock from international oil markets to domestic prices and the public budget. It examines how fuel subsidies shaped the prices consumers paid and the costs the government absorbed.
 
 ![Two aligned panels show monthly Brent peaking in April and Malaysian transport inflation increasing more than headline inflation between February and April 2026.](figures/oil-and-inflation.png)
 

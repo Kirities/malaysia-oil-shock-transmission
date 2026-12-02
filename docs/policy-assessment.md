@@ -1,0 +1,61 @@
+# Oil Shock Transmission and Policy Design in Malaysia
+
+[Overview](../README.md) · [简体中文](policy-assessment.zh-CN.md)
+
+## Executive assessment
+
+Malaysia's experience in the first half of 2026 shows how a common external shock can produce very different movements in transport prices, headline inflation and government spending. The analysis connects the Hormuz transit disruption to Malaysia's fuel-pricing system, then examines how the resulting costs are distributed across households, firms and the public budget. The policy priority is to preserve purchasing power and viable business operations during a temporary disruption while retaining room to respond if the shock persists.
+
+## 1. From a shipping disruption to a domestic price shock
+
+The U.S. Energy Information Administration estimates that oil flows through the Strait of Hormuz fell from 21.6 million barrels per day in the fourth quarter of 2025 to 5.1 million in the second quarter of 2026, a decline of about 76%. The flow series covers crude, condensate and petroleum products. Shipping disruptions affect Malaysian buyers through both physical availability and the international prices paid for replacement cargoes. Local production provides some supply, while crude grades, refinery requirements and trade in finished products also shape exposure. [Transit and crude-supply sources](sources.md#event-and-policy-evidence)
+
+Brent rose by 65.5% between February and April, then fell to USD 85.40 per barrel in June. Transport inflation increased by 4.8 percentage points between February and April, compared with 0.5 percentage points for headline inflation. By June, the two rates were 2.8% and 1.9%, respectively. The series are aligned by month and retain their original units. [Monthly observations](../data/monthly_observations.csv)
+
+| Benchmark | February 2026 | April 2026 | June 2026 |
+| --- | ---: | ---: | ---: |
+| Brent spot price, USD per barrel | 70.89 | 117.29 | 85.40 |
+| Malaysia headline CPI, year on year | 1.4% | 1.9% | 1.9% |
+| Malaysia transport CPI, year on year | −0.7% | 4.1% | 2.8% |
+
+## 2. How the costs are distributed
+
+**Households.** Administered fuel prices can limit the immediate increase faced by eligible motorists. Households that drive little may experience the shock through food distribution, services or public transport. The purchasing-power effect depends on each household's spending mix and actual access to subsidies and transfers. Sumbangan Tunai Rahmah (STR) provides cash support. Sumbangan Asas Rahmah (SARA) provides MyKad-based credit for essentials. The 2026 programme includes eligible STR recipients beyond the eKasih poor and extremely poor groups, with benefit levels varying by status. [Household programme source](sources.md#event-and-policy-evidence)
+
+**Firms and lenders.** Fuel, freight and imported inputs can increase working-capital needs before a firm can raise prices or collect receivables. Bank Negara Malaysia's RM5 billion SME Stabilisation Relief Facility provides eligible firms with up to RM750,000 in working-capital financing, at a rate of up to 3.75% per year including the guarantee fee, with guarantee coverage up to 80%. These are facility terms. To evaluate delivery, track the elapsed time from a complete application to disbursement, sector coverage, arrears and guarantee claims. Faster processing is particularly valuable when cash is needed before the next payroll or supplier settlement. [Facility source](sources.md#event-and-policy-evidence)
+
+**Public finances.** The Ministry of Finance reported RON95 and diesel subsidies of about RM0.7 billion in January, nearly RM5 billion in March and RM7.5 billion in April. Its 10 June notice listed RM1.99 per litre for eligible BUDI95 purchases and RM3.72 for unsubsidised RON95 for 11–17 June. At those prices, the retail bill differs by RM346 for 200 litres. The budget effect should be calculated separately using eligible volumes, the reimbursable price gap and programme rules. [Fuel-pricing and subsidy sources](sources.md#event-and-policy-evidence)
+
+**Monetary and market conditions.** Bank Negara Malaysia held the Overnight Policy Rate at 2.75% on 7 May. The case for a hold is strongest when the increase remains concentrated in fuel-related prices and expectations are stable. A broader rise in core prices, wages or expectations would change that assessment. A weaker ringgit raises the local-currency cost of a given USD oil price, although the ringgit's response to an oil shock depends on broader trade and financial conditions. Lending spreads and credit availability can also change while the policy rate stays fixed. [May monetary policy statement](https://www.bnm.gov.my/-/monetary-policy-statement-07052026)
+
+## 3. Transmission and sensitivity
+
+Let `p` be the proportional increase in the USD Brent price and `e` the proportional increase in MYR per USD. Positive `e` represents ringgit depreciation. Ignoring changes in freight, insurance and grade differentials, the proportional change in a benchmark input cost is `m = (1 + p)(1 + e) − 1`.
+
+The scenario model approximates the resulting change in the headline CPI **level**, in percentage points, as `100 × m × [w × a × (1 − θ) + k]`. The direct term uses a stylised fuel basket weight `w = 0.03`, retail pass-through before additional protection `a = 0.60`, and insulation `θ` of 25%, 50% or 75%. The aggregate indirect coefficient `k = 0.012` applies to non-fuel components such as goods affected by freight costs and stays fixed across scenarios. It captures only indirect effects, so direct fuel effects are counted once. All coefficients are illustrative.
+
+| Ringgit change under 40% higher Brent | 25% direct insulation | 50% direct insulation | 75% direct insulation |
+| --- | ---: | ---: | ---: |
+| 5% appreciation | 0.84 | 0.69 | 0.54 |
+| Unchanged | 1.02 | 0.84 | 0.66 |
+| 5% depreciation | 1.20 | 0.99 | 0.78 |
+
+At unchanged exchange rates and 50% insulation, a 40% oil increase adds 0.36 points directly and 0.48 points indirectly. With 5% depreciation the same oil increase raises the benchmark input cost by 47%. The contribution then rises from 0.84 to about 0.99 points. The 27-case grid also covers Brent shocks of 20% and 60%. It isolates the price channel under fixed assumptions. [Full sensitivity results](../data/pass_through_scenarios.csv)
+
+## 4. Policy sequence
+
+| Horizon | Decision | Measures to track |
+| --- | --- | --- |
+| Immediate | Keep the policy rate responsive to underlying inflation and demand. Use a sustained Brent threshold, such as USD 100 per barrel over a 30-day calendar average, to trigger a joint fiscal review. Include the MYR benchmark, fuel volumes and projected budget exposure. | Core inflation, expectations, weekly price gaps, eligible volume and subsidy costs |
+| Immediate | Pilot a five-business-day decision target for complete applications from demonstrably affected viable SMEs. Preserve viability assessment and track disbursement separately from approval. | Median and upper-tail wait times, sector coverage, arrears and guarantee claims |
+| Medium term | Use existing STR and SARA delivery to test a temporary top-up linked to the cost of essentials. Set an expiry, publish eligibility and measure both missed eligible households and payments outside the target population. | Coverage, reporting-to-payment lag, transfer adequacy and targeting error |
+| Medium term | Assess public and industry-held petroleum stocks using release scenarios, product-level drawdown rates, storage costs and terminal access. Test 30-, 60- and 90-day coverage cases against a consistent denominator. | Days of usable stock cover, release lead time, delivery capacity and holding cost |
+| Long term | Prioritise transport efficiency, electrification and complementary charging and grid investment. The National Energy Transition Roadmap targets 70% renewable installed power capacity by 2050. Track avoided petroleum use alongside progress toward the power-sector target. | Petroleum use in transport, fleet uptake, charging availability and grid readiness |
+
+The proposed Brent review uses the mean of published daily observations in a trailing 30-calendar-day window. A trigger initiates a review of coverage, cost sharing and expiry. The stock cases can use daily net oil imports for comparison with the IEA member-country benchmark, with product availability and regional logistics assessed separately. [Energy roadmap and IEA stock definitions](sources.md#event-and-policy-evidence)
+
+## 5. Scope and evaluation
+
+The evidence is a descriptive case study of January–June 2026 using published monthly series and dated policy records. The sensitivity model represents a price-level shift relative to a scenario baseline. Year-on-year inflation also depends on shock timing, historical prices and base effects. The observed movements combine changes in oil prices and multiple domestic factors. Identifying an incremental policy effect would require variation in exposure or eligibility and a credible comparison.
+
+A follow-up evaluation could combine weekly retail and benchmark prices with fuel eligibility and sales volumes, use item-level CPI and input-output data to investigate indirect transmission, and link anonymised disbursement records to arrears and business outcomes. A fuller fiscal comparison would quantify household support per ringgit of expenditure and reconcile subsidies with eligible fuel volumes. Together these measures would show which instruments protect real incomes, which preserve productive capacity, and how much fiscal flexibility remains for a longer disruption.

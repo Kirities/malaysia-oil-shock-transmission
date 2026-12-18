@@ -16,6 +16,8 @@
 - [月度观测数据](data/monthly_observations.csv)及[来源说明](docs/sources.zh-CN.md)
 - [传导敏感性分析结果](data/pass_through_scenarios.csv)
 
+[传导时滞分析](data/response_paths.csv)显示，在直接保护比例为 50% 时，若间接成本分三个月传导，6 月模拟 CPI 相对 2 月基准的差距从 0.430 点增至 0.732 点。[比较模拟路径](figures/response-paths.png)
+
 ## 复现图表和情景结果
 
 在仓库根目录使用 Python 3.10 或更新版本运行以下命令。
@@ -23,6 +25,7 @@
 ```sh
 python -m pip install -r requirements.txt
 python reproduce.py
+python -m unittest discover -s tests -v
 ```
 
-脚本读取仓库内的月度观测值，重新绘制图表，并计算由布伦特油价、汇率和直接燃油价格保护设定构成的 27 种示例情景。安装 Pillow 后即可离线运行。
+脚本读取仓库内的月度观测值，重绘两幅图，生成六条响应路径，并计算由布伦特油价、汇率和直接燃油价格保护设定构成的 27 种示例情景。安装 Pillow 后即可离线运行。

@@ -6,7 +6,7 @@
 
 ## Executive assessment
 
-Between January and April 2026, Malaysia’s reported monthly subsidies for RON95 and diesel rose from about RM0.7 billion to RM7.5 billion. Subsidies limited what eligible motorists paid at the pump, but households also faced higher costs through freight and other services. In an illustrative scenario with a 40% Brent price increase and a fixed exchange rate, raising protection against direct fuel costs from 25% to 75% reduces the modelled CPI increase from 1.02 to 0.66 points. The indirect component stays at 0.48 points by assumption.
+Between January and April 2026, Malaysia’s reported monthly subsidies for RON95 and diesel rose from about RM0.7 billion to RM7.5 billion. Subsidies limited what eligible motorists paid at the pump, but households also faced higher costs through freight and other services. In an illustrative scenario with a 40% Brent price increase and a fixed exchange rate, raising protection against direct fuel costs from 25% to 75% reduces the modelled CPI increase from 1.02 to 0.66 points. The indirect component stays at 0.48 points by assumption. Applying the same coefficients to the observed Brent path shows why the timing of relief matters. With 50% protection, spreading indirect costs over three months shifts the simulated peak from April to May.
 
 ## 1. From a shipping disruption to a domestic price shock
 
@@ -36,7 +36,7 @@ The sensitivity analysis examines how exchange-rate movements and fuel-price pro
 
 Let `p` be the proportional increase in the USD Brent price and `e` the proportional increase in MYR per USD. Positive `e` represents ringgit depreciation. Ignoring changes in freight, insurance and grade differentials, the proportional change in a benchmark input cost is `m = (1 + p)(1 + e) − 1`.
 
-The scenario model approximates the resulting change in the headline CPI **level**, in percentage points, as `100 × m × [w × a × (1 − θ) + k]`. The direct term uses a stylised fuel basket weight `w = 0.03`, retail pass-through before additional protection `a = 0.60`, and insulation `θ` of 25%, 50% or 75%. The aggregate indirect coefficient `k = 0.012` applies to non-fuel components such as goods affected by freight costs and stays fixed across scenarios. It captures only indirect effects, so direct fuel effects are counted once. All coefficients are illustrative.
+The scenario model approximates the resulting change in the headline CPI **level**, in index points on a base of 100, as `100 × m × [w × a × (1 − θ) + k]`. The direct term uses a stylised fuel basket weight `w = 0.03`, retail pass-through before additional protection `a = 0.60`, and insulation `θ` of 25%, 50% or 75%. The aggregate indirect coefficient `k = 0.012` applies to non-fuel components such as goods affected by freight costs and stays fixed across scenarios. It captures only indirect effects, so direct fuel effects are counted once. All coefficients are illustrative.
 
 | Ringgit change under 40% higher Brent | 25% direct insulation | 50% direct insulation | 75% direct insulation |
 | --- | ---: | ---: | ---: |
@@ -45,6 +45,33 @@ The scenario model approximates the resulting change in the headline CPI **level
 | 5% depreciation | 1.20 | 0.99 | 0.78 |
 
 At unchanged exchange rates and 50% insulation, a 40% oil increase adds 0.36 points directly and 0.48 points indirectly. With 5% depreciation the same oil increase raises the benchmark input cost by 47%. The contribution then rises from 0.84 to about 0.99 points. The 27-case grid also covers Brent shocks of 20% and 60%. It isolates the price channel under fixed assumptions. [Full sensitivity results](../data/pass_through_scenarios.csv)
+
+### Timing of indirect transmission
+
+The static comparison holds the indirect coefficient fixed. A separate experiment holds its long-run value fixed and changes the speed of adjustment. Suppose retail prices respond immediately but firms reprice deliveries in staggered contracts. If equal shares update each month over a cycle of $L$ months, the cost entering non-fuel prices is a trailing average. Compare immediate adjustment ($L=1$) with a three-month cycle ($L=3$).
+
+$$
+m_t=B_t/B_{\mathrm{Feb}}-1,\qquad
+G_t(L)=100\left[wa(1-\theta)m_t+\frac{k}{L}\sum_{j=0}^{L-1}m_{t-j}\right].
+$$
+
+Here $B_t$ denotes observed monthly Brent, the exchange rate is held fixed and $G_t$ measures the modelled gap in index points relative to a flat February baseline of 100. Set earlier gaps to zero to isolate the post-February path. January is excluded from the initial conditions. A permanent shock produces the same response under either rule after three months. A temporary shock can leave a larger residual under slower repricing.
+
+![At 50% protection immediate adjustment peaks in April. A three-month indirect response peaks in May and remains higher in June.](../figures/response-paths.png)
+
+**Simulated responses.** Direct protection changes the contemporaneous component only. [Monthly components under all six specifications](../data/response_paths.csv)
+
+| Direct protection | Immediate April peak | Three-month May peak | June, immediate | June, three-month |
+| --- | ---: | ---: | ---: | ---: |
+| 25% | 1.669 | 1.339 | 0.522 | 0.825 |
+| 50% | 1.375 | 1.108 | 0.430 | 0.732 |
+| 75% | 1.080 | 0.878 | 0.338 | 0.640 |
+
+With 50% protection, the June direct contribution is 0.184 points under either rule. The indirect contribution rises from 0.246 to 0.548 when April and May remain in the pricing window. The June difference of 0.303 points (before rounding components) is invariant to protection because the direct term cancels. By contrast, peak timing depends on the relative strength of the two channels. At 25% protection, May exceeds April by only 0.011 points under gradual repricing.
+
+The timing condition follows by subtracting the April response from May’s. With three-month averaging, the indirect change is $100k(m_{May}-m_{Feb})/3$, while the direct change is $100wa(1-\theta)(m_{May}-m_{Apr})$. May exceeds April when protection is above roughly 20.6% at the stated coefficients. This threshold depends on the observed price path and the assumed weights. The small margin at 25% makes the peak month sensitive to calibration.
+
+A fiscal review tied only to falling spot prices could therefore miss continuing pressure on delivery costs. Weekly freight invoices and contract reset dates would help distinguish these paths. Six monthly observations cannot identify a lag distribution, and comparing simulated index gaps directly with observed year-on-year rates would mix different baselines.
 
 ## 4. Policy sequence
 

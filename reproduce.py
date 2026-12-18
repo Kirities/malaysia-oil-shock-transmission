@@ -86,9 +86,68 @@ def draw_panel(draw, bounds, ticks, series, tick_font):
                 draw.ellipse(box, fill=color)
 
 
-def draw_figure():
+def read_observations():
     with (DATA / "monthly_observations.csv").open(encoding="utf-8", newline="") as data:
-        observations = list(csv.DictReader(data))
+        rows = list(csv.DictReader(data))
+    if [r["month"] for r in rows] != [f"2026-{i:02d}" for i in range(1, 7)]:
+        raise ValueError("Expected January through June 2026 in order")
+    if any(D(r["brent_usd_per_barrel"]) <= 0 for r in rows):
+        raise ValueError("Brent prices must be positive")
+    return rows
+
+
+def response_paths(observations):
+    """Rebase at February and hold the currency fixed. Prior gaps are zero."""
+    baseline = D(observations[1]["brent_usd_per_barrel"])
+    gaps = [D(row["brent_usd_per_barrel"]) / baseline - 1 for row in observations[1:]]
+    for protection, window in product((25, 50, 75), (1, 3)):
+        for t, gap in enumerate(gaps):
+            exposure = sum(gaps[max(0, t-window+1):t+1]) / window
+            direct = (100 - protection) * FUEL_WEIGHT * RETAIL_PASS_THROUGH * gap
+            indirect = 100 * INDIRECT_SENSITIVITY * exposure
+            yield {
+                "month": observations[t+1]["month"],
+                "protection_pct": protection,
+                "window_months": window,
+                "direct_pp": round(direct, 6),
+                "indirect_pp": round(indirect, 6),
+                "total_pp": round(direct + indirect, 6),
+            }
+
+
+def export_paths(observations):
+    rows = list(response_paths(observations))
+    with (DATA / "response_paths.csv").open("w", encoding="utf8", newline="") as file:
+        writer = csv.DictWriter(file, fieldnames=list(rows[0]), lineterminator="\n")
+        writer.writeheader()
+        writer.writerows(rows)
+
+    chart = Image.new("RGB", (1240, 740), "white")
+    draw = ImageDraw.Draw(chart)
+    title = ImageFont.load_default(size=42)
+    label = ImageFont.load_default(size=26)
+    note = ImageFont.load_default(size=23)
+    draw.text((65, 35), "How delivery lags shift the peak", font=title, fill=INK)
+    draw.text((65, 100), "Simulated CPI level gap (February 2026 = 100), fixed MYR/USD, 50% protection", font=label, fill=MUTED)
+    series = []
+    for window, color, marker, caption, x in (
+        (1, BLUE, "circle", "Immediate indirect costs", 116),
+        (3, ORANGE, "square", "Three-month average", 690),
+    ):
+        values = [float(r["total_pp"]) for r in rows
+                  if r["protection_pct"] == 50 and r["window_months"] == window]
+        series.append((values, color, marker))
+        box = (x, 168, x+16, 184)
+        (draw.ellipse if marker == "circle" else draw.rectangle)(box, fill=color)
+        draw.text((x+30, 176), caption, anchor="lm", font=label, fill=INK)
+    draw_panel(draw, (116, 240, 1166, 575), (0, 0.4, 0.8, 1.2, 1.6), series, note)
+    for i, month in enumerate(("Feb", "Mar", "Apr", "May", "Jun")):
+        draw.text((116 + i*262.5, 599), month, font=label, fill=MUTED, anchor="mt")
+    draw.text((65, 674), "EIA monthly Brent prices and illustrative coefficients. Both paths assume immediate retail adjustment.", font=note, fill=MUTED)
+    chart.save(FIGURES / "response-paths.png", optimize=True)
+
+
+def draw_figure(observations):
 
     brent = [float(row["brent_usd_per_barrel"]) for row in observations]
     headline = [float(row["headline_cpi_yoy_pct"]) for row in observations]
@@ -136,4 +195,6 @@ def draw_figure():
 
 if __name__ == "__main__":
     write_scenarios()
-    draw_figure()
+    observations = read_observations()
+    draw_figure(observations)
+    export_paths(observations)

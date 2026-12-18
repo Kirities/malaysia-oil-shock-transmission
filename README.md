@@ -16,6 +16,8 @@ By June, Brent had fallen to USD 85.40 and transport inflation had eased to 2.8%
 - [Observed monthly series](data/monthly_observations.csv) and [source notes](docs/sources.md)
 - [Pass-through sensitivity results](data/pass_through_scenarios.csv)
 
+In the [timing experiment](data/response_paths.csv), spreading indirect costs over three months raises the simulated June CPI gap from 0.430 to 0.732 index points at 50% protection. [Compare paths](figures/response-paths.png). These are conditional scenarios relative to February.
+
 ## Reproduce the figure and scenarios
 
 Run from the repository root with Python 3.10 or newer.
@@ -23,6 +25,7 @@ Run from the repository root with Python 3.10 or newer.
 ```sh
 python -m pip install -r requirements.txt
 python reproduce.py
+python -m unittest discover -s tests -v
 ```
 
-The script reads the bundled monthly observations, redraws the figure and recomputes 27 illustrative combinations of Brent prices, exchange rates and direct fuel-price protection. It runs offline after installing Pillow.
+The script reads the bundled monthly observations, redraws both figures, generates six response paths and recomputes 27 illustrative combinations of Brent prices, exchange rates and direct fuel-price protection. It runs offline after installing Pillow.

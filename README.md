@@ -1,16 +1,16 @@
-# Inflation and Fiscal Exposure under an Oil Supply Shock:
+# Fuel Subsidies and Inflation in Malaysia During the 2026 Oil Shock
 
-*Fuel Price Pass-Through under Malaysia’s Subsidy Regime*
+*Retail prices, transport costs and public spending, January–June 2026*
 
 [简体中文](README.zh-CN.md)
 
-When the Strait of Hormuz disruption raised global oil costs in the first half of 2026, Malaysian consumers faced higher transport prices while eligible motorists continued to buy subsidised RON95 at administered prices. This study traces the shock from international oil markets to domestic prices and the public budget. It examines how fuel subsidies shaped the prices consumers paid and the costs the government absorbed.
+For the week of 11–17 June 2026, Malaysia priced subsidised RON95 at RM1.99 per litre for eligible motorists and unsubsidised RON95 at RM3.72. At those prices, eligibility saved a motorist RM346 on 200 litres. The cost to the government depended on the volume of subsidised sales and the reimbursement rules.
 
 ![Two aligned panels show monthly Brent peaking in April and Malaysian transport inflation increasing more than headline inflation between February and April 2026.](figures/oil-and-inflation.png)
 
-Brent rose from USD 70.89 per barrel in February to USD 117.29 in April. Over the same period, Malaysia's transport inflation moved from −0.7% to 4.1% year on year, while headline inflation increased from 1.4% to 1.9%. The Ministry of Finance reported roughly RM7.5 billion in April RON95 and diesel subsidies. Eligible users paid RM1.99 per litre for subsidised RON95 in the ministry's March and June pricing releases. [Data and sources](docs/sources.md)
+During the disruption in the Strait of Hormuz, Brent rose from USD 70.89 per barrel in February to USD 117.29 in April. Malaysia’s year-on-year transport inflation rose by 4.8 percentage points over those two months, compared with 0.5 points for headline inflation. The Ministry of Finance reported roughly RM7.5 billion in April subsidies for RON95 and diesel combined. [Data and sources](docs/sources.md)
 
-The report evaluates who absorbs the shock under five policy instruments. Fuel subsidies absorb part of the immediate price increase through the budget. Targeted transfers protect purchasing power, and working-capital finance helps viable firms bridge temporary cash shortfalls. The policy rate addresses wider inflation and demand conditions. Petroleum reserve design and transport electrification address the exposure to future disruptions.
+By June, Brent had fallen to USD 85.40 and transport inflation had eased to 2.8%. Headline inflation was still 1.9%, its April rate. The report examines how freight costs can reach households even when they buy subsidised fuel.
 
 - [Policy assessment](docs/policy-assessment.md)
 - [Observed monthly series](data/monthly_observations.csv) and [source notes](docs/sources.md)

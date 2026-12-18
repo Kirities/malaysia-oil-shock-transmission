@@ -1,12 +1,12 @@
-# Inflation and Fiscal Exposure under an Oil Supply Shock:
+# Fuel Subsidies and Inflation in Malaysia During the 2026 Oil Shock
 
-*Fuel Price Pass-Through under Malaysia’s Subsidy Regime*
+*Retail prices, transport costs and public spending, January–June 2026*
 
 [Overview](../README.md) · [简体中文](policy-assessment.zh-CN.md)
 
 ## Executive assessment
 
-In the first half of 2026, the Hormuz supply disruption raised international oil costs while Malaysia maintained administered prices for subsidised fuels. Transport inflation rose more sharply than headline inflation between February and April, and reported RON95 and diesel subsidies increased over the early months of the shock. The analysis uses these developments to examine how fuel-price protection changes who pays and when. It evaluates how targeted household relief and SME working-capital support can complement that protection while preserving fiscal room if the disruption persists.
+Between January and April 2026, Malaysia’s reported monthly subsidies for RON95 and diesel rose from about RM0.7 billion to RM7.5 billion. Subsidies limited what eligible motorists paid at the pump, but households also faced higher costs through freight and other services. In an illustrative scenario with a 40% Brent price increase and a fixed exchange rate, raising protection against direct fuel costs from 25% to 75% reduces the modelled CPI increase from 1.02 to 0.66 points. The indirect component stays at 0.48 points by assumption.
 
 ## 1. From a shipping disruption to a domestic price shock
 

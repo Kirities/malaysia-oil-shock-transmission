@@ -26,6 +26,34 @@ By June, Brent had fallen to USD 85.40 and transport inflation had eased to 2.8%
 
 In the [timing experiment](data/response_paths.csv), spreading indirect costs over three months raises the simulated June CPI gap from 0.430 to 0.732 index points at 50% protection. [Compare paths](figures/response-paths.png). These are conditional scenarios relative to February.
 
+## Oil price reversal through June
+
+The fall from April to June removed USD 31.89 of the USD 46.40 increase since February. About 69% of the increase in dollars had unwound, leaving Brent roughly one fifth above its February level. A freight operator renewing a contract in June might still have to recover costs incurred when prices were considerably higher. A motorist buying fuel that week faced a different calculation, governed by the applicable retail price and the litres qualifying for support.
+
+The difference is visible in the domestic series. In February transport inflation ran 2.1 percentage points below the headline rate. In April it ran 2.2 points above it. By June that premium had narrowed to 0.9 points. These comparisons describe the changing position of transport in the price distribution. Calculating how much transport added to headline inflation would require its expenditure weight and the underlying price indices.
+
+## Transmission under staggered price adjustment
+
+The [monthly experiment](data/response_paths.csv) uses February as a common starting point. The first specification lets higher input prices reach both retail fuel and other goods immediately. The second keeps the same direct response but spreads the indirect effect evenly across three months. This could arise if three groups of suppliers reset their prices at different dates. Each supplier group then carries its most recent price forward until the next reset.
+
+At half protection, the gradual response lowers the April gap by about 0.342 index points. It raises the June gap by about 0.303 points. The first result describes relief during the initial price rise. The second measures pressure that persists as oil prices retreat. A household budgeting for April and a treasury deciding in June whether to extend support would therefore draw different lessons from the same delay.
+
+There is also a measurable amount of pressure beyond the observation window. If the benchmark were to return immediately to February's level after June and stay there, the gradual rule would still carry about 0.286 points into July and 0.082 into August. These conditional calculations follow directly from the May and June contributions in the experiment. They show why a lower peak can coexist with the same cumulative exposure once firms finish adjusting prices.
+
+## Coverage of household relief
+
+At the quoted June prices, a household purchasing fifty eligible litres saves RM86.50 compared with buying the same amount without the discount. A household purchasing two hundred eligible litres saves four times as much. A household with no vehicle receives no direct saving at the pump, even if it spends a large share of its income on groceries delivered by road. The retail price gap determines the saving per litre. Travel needs and eligibility determine how much of that saving reaches each household.
+
+The [policy assessment](docs/policy-assessment.md) compares this benefit with support for essentials and short-term business finance. Cash or purchasing credit can reach families whose main exposure is through delivered goods. Working-capital finance can help a viable supplier pay a fuel bill before receiving payment from a customer. Evaluating either instrument requires a date as well as an amount. A payment arriving after a household has already cut food purchases or a firm has missed payroll may leave costs that later reimbursement cannot fully reverse.
+
+## A fiscal review during a retreat in spot prices
+
+The reported April subsidy bill covers both diesel and RON95. Estimating the effect of changing one administered price requires a separate volume for each product and the price difference the government actually reimburses. A review should also separate the cost incurred on current sales from payments against claims accumulated earlier. Otherwise a rise in cash spending could be mistaken for a renewed increase in exposure on newly purchased fuel.
+
+Currency movements add another reason to examine domestic procurement costs. A forty percent rise in the dollar oil price accompanied by a five percent increase in ringgit per dollar raises the local benchmark by forty-seven percent. The extra two percentage points beyond simple addition arise because the currency change applies to the higher oil price. In the [scenario grid](data/pass_through_scenarios.csv), that interaction affects the cost entering both direct and indirect channels.
+
+The practical implication is to compare three sets of records at each review. Product-level claims show where public spending is concentrated. Freight invoices indicate how much of the earlier shock is still entering retail prices. Household expenditure and benefit records show who is absorbing the remaining burden. A retreat in Brent can support a smaller fuel commitment while leaving a case for temporary assistance with essentials.
+
 ## Reproduce the figure and scenarios
 
 Run from the repository root with Python 3.10 or newer.

@@ -1,8 +1,10 @@
-# Fuel Subsidies and Inflation in Malaysia During the 2026 Oil Shock
+# Inflation and Fiscal Exposure under an Oil Supply Shock:
 
-*Retail prices, transport costs and public spending, January–June 2026*
+*Fuel Price Pass-Through under Malaysia’s Subsidy Regime, January–June 2026*
 
 [Overview](../README.md) · [简体中文](policy-assessment.zh-CN.md)
+
+**Keywords**  Fuel subsidies · Price transmission · Fiscal exposure
 
 ## Executive assessment
 
@@ -20,7 +22,7 @@ Brent rose by 65.5% between February and April, then fell to USD 85.40 per barre
 | Malaysia headline CPI, year on year | 1.4% | 1.9% | 1.9% |
 | Malaysia transport CPI, year on year | −0.7% | 4.1% | 2.8% |
 
-## 2. Who absorbs the costs of the oil shock
+## 2. Distribution of oil price exposure
 
 **Households.** Administered fuel prices can limit the immediate increase faced by eligible motorists. Households that drive little may experience the shock through food distribution, services or public transport. The purchasing-power effect depends on each household's spending mix and actual access to subsidies and transfers. Sumbangan Tunai Rahmah (STR) provides cash support. Sumbangan Asas Rahmah (SARA) provides MyKad-based credit for essentials. The 2026 programme includes eligible STR recipients beyond the eKasih poor and extremely poor groups, with benefit levels varying by status. [Household programme source](sources.md#event-and-policy-evidence)
 
@@ -72,6 +74,10 @@ With 50% protection, the June direct contribution is 0.184 points under either r
 The timing condition follows by subtracting the April response from May’s. With three-month averaging, the indirect change is $100k(m_{May}-m_{Feb})/3$, while the direct change is $100wa(1-\theta)(m_{May}-m_{Apr})$. May exceeds April when protection is above roughly 20.6% at the stated coefficients. This threshold depends on the observed price path and the assumed weights. The small margin at 25% makes the peak month sensitive to calibration.
 
 A fiscal review tied only to falling spot prices could therefore miss continuing pressure on delivery costs. Weekly freight invoices and contract reset dates would help distinguish these paths. Six monthly observations cannot identify a lag distribution, and comparing simulated index gaps directly with observed year-on-year rates would mix different baselines.
+
+### Retail protection and delayed indirect costs
+
+In June the three-month scenario leaves 0.548 index points of indirect pressure at every protection level. Raising direct protection from 25% to 75% reduces the total simulated CPI gap from 0.825 to 0.640 points. The indirect share consequently rises from about 66% to 86%. Even when the direct component is small, earlier freight costs can dominate the remaining gap. For a review of subsidy timing, contract renewal dates therefore provide information beyond the prevailing fuel price. [Underlying estimates](../data/response_paths.csv)
 
 ## 4. Policy sequence
 

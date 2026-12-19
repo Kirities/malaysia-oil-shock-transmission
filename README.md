@@ -1,8 +1,16 @@
-# Who absorbed Malaysia’s 2026 oil price shock?
+# Inflation and Fiscal Exposure under an Oil Supply Shock:
 
-*Fuel price pass-through, household savings and fiscal exposure, January–June 2026*
+*Fuel Price Pass-Through under Malaysia’s Subsidy Regime, January–June 2026*
 
 [简体中文](README.zh-CN.md) · [Full report](docs/policy-assessment.md) · [Python analysis](reproduce.py)
+
+Malaysia’s fuel subsidies change where an oil shock first appears. The analysis follows Brent prices through retail fuel pricing, transport costs and public spending. A separate simulation varies the share of direct costs absorbed by subsidies and the time firms take to pass higher freight costs on to consumers.
+
+![Malaysian transport inflation peaked at 4.1% in April during the first half of 2026](overview.svg)
+
+[Figure data](data/monthly_observations.csv) · [Figure code](tools/render_overview.py)
+
+## Retail pricing and public expenditure
 
 For the week of 11–17 June 2026, Malaysia priced subsidised RON95 at RM1.99 per litre for eligible motorists and unsubsidised RON95 at RM3.72. At those prices, eligibility saved a motorist RM346 on 200 litres. The cost to the government depended on the volume of subsidised sales and the reimbursement rules.
 
@@ -29,3 +37,5 @@ python -m unittest discover -s tests -v
 ```
 
 The script reads the bundled monthly observations, redraws both figures, generates six response paths and recomputes 27 illustrative combinations of Brent prices, exchange rates and direct fuel-price protection. It runs offline after installing Pillow.
+
+To refresh the overview chart after rebuilding the tables, run `python tools/render_overview.py`.

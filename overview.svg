@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1160" height="304" viewBox="0 0 1160 304" role="img" aria-labelledby="label">
+<title id="label">Transport price inflation</title>
+<rect width="1160" height="304" fill="#102638"/>
+<path d="M456 32V272" stroke="#446077"/>
+<rect x="38" y="40" width="24" height="5" fill="#88caff"/>
+<text x="75" y="49" fill="#88caff" font-size="18" font-family="Arial, sans-serif" font-weight="700" text-anchor="start">ENERGY ECONOMICS</text>
+<text x="36" y="137" fill="#f6f9fb" font-size="64" font-family="Arial, sans-serif" font-weight="700" text-anchor="start">4.1%</text>
+<text x="39" y="175" fill="#f6f9fb" font-size="21" font-family="Arial, sans-serif" font-weight="400" text-anchor="start">Peak transport inflation in April</text>
+<text x="39" y="231" fill="#c0d0dc" font-size="19" font-family="Arial, sans-serif" font-weight="400" text-anchor="start">Malaysia  /  Monthly observations</text>
+<text x="39" y="259" fill="#c0d0dc" font-size="19" font-family="Arial, sans-serif" font-weight="400" text-anchor="start">January–June 2026</text>
+<text x="493" y="49" fill="#f6f9fb" font-size="23" font-family="Arial, sans-serif" font-weight="700" text-anchor="start">Transport price inflation</text>
+<text x="493" y="79" fill="#c0d0dc" font-size="18" font-family="Arial, sans-serif" font-weight="400" text-anchor="start">Year-on-year change in transport CPI (%)</text>
+<path d="M751.375 99V278" stroke="#8196a8"/>
+<text x="493" y="119.91666666666667" fill="#f6f9fb" font-size="19" font-family="Arial, sans-serif" font-weight="400" text-anchor="start">Jan</text>
+<rect x="705.00" y="107.92" width="46.38" height="12" fill="#ffbb83"/>
+<text x="1118" y="119.91666666666667" fill="#ffbb83" font-size="19" font-family="Arial, sans-serif" font-weight="700" text-anchor="end">-0.7</text>
+<text x="493" y="149.75" fill="#f6f9fb" font-size="19" font-family="Arial, sans-serif" font-weight="400" text-anchor="start">Feb</text>
+<rect x="705.00" y="137.75" width="46.38" height="12" fill="#ffbb83"/>
+<text x="1118" y="149.75" fill="#ffbb83" font-size="19" font-family="Arial, sans-serif" font-weight="700" text-anchor="end">-0.7</text>
+<text x="493" y="179.58333333333331" fill="#f6f9fb" font-size="19" font-family="Arial, sans-serif" font-weight="400" text-anchor="start">Mar</text>
+<rect x="751.38" y="167.58" width="106.00" height="12" fill="#88caff"/>
+<text x="1118" y="179.58333333333331" fill="#88caff" font-size="19" font-family="Arial, sans-serif" font-weight="700" text-anchor="end">1.6</text>
+<text x="493" y="209.41666666666669" fill="#f6f9fb" font-size="19" font-family="Arial, sans-serif" font-weight="400" text-anchor="start">Apr</text>
+<rect x="751.38" y="197.42" width="271.62" height="12" fill="#88caff"/>
+<text x="1118" y="209.41666666666669" fill="#88caff" font-size="19" font-family="Arial, sans-serif" font-weight="700" text-anchor="end">4.1</text>
+<text x="493" y="239.25" fill="#f6f9fb" font-size="19" font-family="Arial, sans-serif" font-weight="400" text-anchor="start">May</text>
+<rect x="751.38" y="227.25" width="251.75" height="12" fill="#88caff"/>
+<text x="1118" y="239.25" fill="#88caff" font-size="19" font-family="Arial, sans-serif" font-weight="700" text-anchor="end">3.8</text>
+<text x="493" y="269.08333333333337" fill="#f6f9fb" font-size="19" font-family="Arial, sans-serif" font-weight="400" text-anchor="start">Jun</text>
+<rect x="751.38" y="257.08" width="185.50" height="12" fill="#88caff"/>
+<text x="1118" y="269.08333333333337" fill="#88caff" font-size="19" font-family="Arial, sans-serif" font-weight="700" text-anchor="end">2.8</text>
+</svg>

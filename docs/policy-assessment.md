@@ -6,7 +6,7 @@
 
 ## Executive assessment
 
-Between January and April 2026, Malaysia’s reported monthly subsidies for RON95 and diesel rose from about RM0.7 billion to RM7.5 billion. Subsidies limited what eligible motorists paid at the pump, but households also faced higher costs through freight and other services. In an illustrative scenario with a 40% Brent price increase and a fixed exchange rate, raising protection against direct fuel costs from 25% to 75% reduces the modelled CPI increase from 1.02 to 0.66 points. The indirect component stays at 0.48 points by assumption. Applying the same coefficients to the observed Brent path shows why the timing of relief matters. With 50% protection, spreading indirect costs over three months shifts the simulated peak from April to May.
+Between January and April 2026, Malaysia’s reported monthly subsidies for RON95 and diesel rose from about RM0.7 billion to RM7.5 billion. Subsidies limited what eligible motorists paid at the pump, but higher freight and service costs could still reach households. In an illustrative scenario with a 40% Brent price increase and a fixed exchange rate, raising protection against direct fuel costs from 25% to 75% reduces the modelled CPI increase from 1.02 to 0.66 points. The indirect component stays at 0.48 points by assumption. Applying the same coefficients to the observed Brent path shows why the timing of relief matters. With 50% protection, spreading indirect costs over three months shifts the simulated peak from April to May.
 
 ## 1. From a shipping disruption to a domestic price shock
 
